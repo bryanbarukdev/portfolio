@@ -26,7 +26,7 @@ I have actively participated in development squads led by my father, a Senior CT
 *   **Live System:** [Access the Carris Management Dashboard](https://comargumento.com/login)
 *   **Stack:** PHP, REST APIs, Twig, Figma, Data Visualization.
 
-  <img width="1916" height="903" alt="Captura de tela 2026-11-30 135141" src="https://github.com/user-attachments/assets/a3fa3c19-13e2-4133-b44f-534e95204a77" />
+<img width="1916" height="903" alt="Captura de tela 2026-11-30 135141" src="https://github.com/user-attachments/assets/6a92214d-de64-4566-a033-ff7e9c6e380a" />
 
 
 ### 🚗 GWM Brazil (Great Wall Motors) - Smart TV Dashboard
