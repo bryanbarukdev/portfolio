@@ -1,6 +1,6 @@
 <div align="center">
   <h1>👨‍💻 Bryan Baruk | Software Engineer</h1>
-  <p><b>PHP & Flutter Specialist | Vibe Coding (Cursor & DeepSeek) | AI-Assisted Development</b></p>
+  <p><b>PHP & Flutter Specialist | Vibe Coding (Cursor & DeepSeek) | DevSecOps & Cybersecurity</b></p>
   
   <a href="https://www.linkedin.com/in/bryanbaruk" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -15,7 +15,7 @@
 
 <br>
 
-> **Welcome to my professional portfolio.** I am a Software Engineer with a completed high school degree, specializing in building scalable web and mobile applications. I combine solid software architecture with the high velocity of modern AI-assisted development.
+> **Welcome to my professional portfolio.** I am a Software Engineer with a completed high school degree, specializing in building scalable web and mobile applications. I combine solid software architecture with the high velocity of modern AI-assisted development, while keeping a strong focus on security (DevSecOps).
 
 ---
 
@@ -38,6 +38,26 @@
 ---
 
 ## 🏢 Key Professional Projects (Live & Private)
+
+### 🛡️ CyberSec Study Platform & Community (Personal Project)
+**Role:** Co-Founder & Full Stack Developer | **Stack:** `PHP` `Security Architecture` `Web App`
+> A free educational platform and community focused on Cybersecurity, built in collaboration with my brother. We compile, curate, and record content tracks based on our own learning journey (Learning in Public). The platform currently serves **100+ active students** and our Discord community has **150+ members**.
+
+**Security Milestone:** Because our audience consists of cybersecurity students, the platform naturally attracts curious minds testing its defenses. The architecture was designed with security-first principles, and the platform has successfully withstood multiple attempted intrusions with zero successful breaches.
+
+<div align="center">
+  <a href="[COLOQUE_O_LINK_DA_PLATAFORMA_AQUI](https://appbytesec.com.br/)" target="_blank">
+    <img src="https://img.shields.io/badge/Access_Live_Platform-CyberSec_Study-10B981?style=for-the-badge&logo=shield&logoColor=white" alt="CyberSec Platform" />
+  </a>
+  <a href="discord.com/invite/TwXsx7ceU6" target="_blank">
+    <img src="https://img.shields.io/badge/Join_Community-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Community" />
+  </a>
+  <br><br>
+  <!-- Se você tiver um print da plataforma, arraste a imagem aqui no GitHub e substitua o link abaixo -->
+  <img width="1919" height="915" alt="Captura de tela 2026-11-30 140819" src="https://github.com/user-attachments/assets/3fecc96c-5410-4a2c-9003-60ad271a9828" />
+</div>
+
+<br><hr><br>
 
 ### 🚌 Carris Metropolitana (Portugal) - Data Management Dashboard
 **Role:** Software Engineer (APIs) | **Stack:** `PHP` `REST APIs` `Twig` `Figma` `Data Visualization`
@@ -112,11 +132,22 @@
 <img src="https://img.shields.io/badge/DeepSeek_Harness-4B0082?style=for-the-badge" alt="DeepSeek" />
 <img src="https://img.shields.io/badge/Vibe_Coding-FF69B4?style=for-the-badge" alt="Vibe Coding" />
 
-### 💻 Languages & Frameworks
-<img src="https://skillicons.dev/icons?i=php,laravel,flutter,dart,js,html,css,twig" />
+### 💻 Backend & Mobile
+<img src="https://skillicons.dev/icons?i=php,laravel,flutter,dart,python,fastapi" />
+<br>
+<code>PHP (Slim/Laravel)</code> • <code>Flutter/Dart</code> • <code>Python</code> • <code>FastAPI</code>
 
-### ⚙️ Tools & Databases
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,gitlab,figma,postman,vscode,linux" />
+### 🗄️ Databases & Cloud/DevOps
+<img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,gitlab,linux" />
+<br>
+<code>MySQL</code> • <code>Docker</code> • <code>DevOps</code>
+
+### 🛡️ Cybersecurity & DevSecOps
+<img src="https://img.shields.io/badge/Security-10B981?style=for-the-badge&logo=shield&logoColor=white" />
+<img src="https://img.shields.io/badge/DevSecOps-FF5722?style=for-the-badge&logo=security&logoColor=white" />
+<img src="https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=hackthebox&logoColor=white" />
+<br>
+<code>Web Security</code> • <code>Vulnerability Analysis</code> • <code>Secure Architecture</code>
 
 </div>
 
@@ -125,5 +156,5 @@
 ---
 
 <div align="center">
-  <i>"Clean Code + AI-Assisted Dev = High Performance"</i>
+  <i>"Clean Code + AI-Assisted Dev + Security First = High Performance"</i>
 </div>
